@@ -30,7 +30,7 @@ It is an early release and I would love your feedback. Please open an issue with
 
 1. Download the latest `Vela-mac.zip` from the Releases page and unzip it.
 2. Drag **Vela** into your **Applications** folder.
-3. The first time, macOS may say it cannot verify the app, because it is not notarized (that needs a paid Apple Developer account). Right-click **Vela** in Applications, choose **Open**, then **Open** again. If macOS still blocks it, go to System Settings, Privacy & Security, and click **Open Anyway**.
+3. The first time, macOS will refuse to open Vela, because it is not notarized by Apple (that needs a paid Apple Developer account). To allow it, try to open Vela once and close the warning. Then go to **System Settings, Privacy & Security**, scroll to the Security section, click **Open Anyway** next to Vela, and enter your password. Alternatively, run `xattr -dr com.apple.quarantine /Applications/Vela.app` in Terminal and open Vela normally. Only do this if you are comfortable running an app from an independent developer; the full source code is in this repository.
 
 ## First launch
 
@@ -49,6 +49,12 @@ cd vela-mac
 ~~~
 
 If you build in the Xcode app instead, open the target's Signing and Capabilities tab and, under App Sandbox, tick **Outgoing Connections (Client)** and set **User Selected File** to Read Only. The macOS deployment target should be 26.0.
+
+## Feedback
+
+This is an early test build, and I would love to hear what works and what does not. Please open an issue and include your Mac model, your macOS version, what you did, and a screenshot if it helps (hide anything private).
+
+Known limits: Apple Silicon only, macOS 26 or newer, and the app is not notarized, so the first launch needs the steps above.
 
 ## Disclaimer
 
