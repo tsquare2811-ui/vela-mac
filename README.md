@@ -60,6 +60,10 @@ Known limits: Apple Silicon only, macOS 26 or newer, and the app is not notarize
 
 Vela is a player and organizer. It does not host, provide, index or distribute any media, and it ships without addons or sources. You choose what to add, and you are responsible for it and for following the laws of your country and the terms of any service you use.
 
+## Privacy
+
+Vela collects nothing and has no accounts or analytics. See [PRIVACY.md](PRIVACY.md).
+
 ## Credits
 
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
